@@ -1,5 +1,12 @@
 *Simple website to do, with external css file!*
 
-# How to edit the file?
-Go to the "styles.css" file then edit!
-!se!
+# Can I fork it?
+Yes, you can fork it!
+
+## How to edit the website?
+
+Go to "index.html" or "styles.css" then edit!
+> [!CAUTION]
+> You should learn HTML, JavaScript, CSS before editing, or else everything will be wrong.
+
+
