@@ -7,6 +7,6 @@ Yes, you can fork it!
 
 Go to "index.html" or "styles.css" then edit!
 > [!CAUTION]
-> You should learn HTML, JavaScript, CSS before editing, or else everything will be wrong.
+> You should learn HTML, JavaScript, and CSS before editing, or else everything will be wrong.
 
 
