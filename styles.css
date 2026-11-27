@@ -1,8 +1,8 @@
-/*Sets the background color.*/
+/*Sets the background's color.*/
 body {
             background:lightblue;
         }
- /*Sets every element in color.*/       
+ /*Sets every element's color.*/       
         body {
             color:steelblue;
         }
